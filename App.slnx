@@ -1,0 +1,9 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="App.csproj" Id="b80fd756-ccd2-45c7-9578-3cc52f6059cb">
+    <Platform Solution="*|x86" Project="x86" />
+  </Project>
+</Solution>

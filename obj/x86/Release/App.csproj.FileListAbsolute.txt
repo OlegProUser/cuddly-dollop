@@ -1,0 +1,12 @@
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\bin\x86\Release\App.exe.config
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\bin\x86\Release\App.exe
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\bin\x86\Release\App.pdb
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\bin\x86\Release\System.Data.SQLite.dll
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\obj\x86\Release\App.csproj.AssemblyReference.cache
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\obj\x86\Release\App.Form1.resources
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\obj\x86\Release\App.Properties.Resources.resources
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\obj\x86\Release\App.csproj.GenerateResource.cache
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\obj\x86\Release\App.csproj.CoreCompileInputs.cache
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\obj\x86\Release\App.csproj.Up2Date
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\obj\x86\Release\App.exe
+C:\Users\Oleg\Desktop\DataBaseIndiv\App\obj\x86\Release\App.pdb
